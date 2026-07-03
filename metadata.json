@@ -1,0 +1,6 @@
+{
+  "name": "Dairy Supervisor Pro",
+  "description": "Professional offline-first field inspection, quality testing, and booth auditing app for Sudha Dairy supervisors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
